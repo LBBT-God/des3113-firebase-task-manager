@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "894282142473",
+    "project_id": "des3113lab-test",
+    "storage_bucket": "des3113lab-test.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:894282142473:android:1e9922d1d3033385c3b9d8",
+        "android_client_info": {
+          "package_name": "com.des3113.my_task_manager"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCjyAjDVy4EjwXajiuhXdlrEtTuUIdxijg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
